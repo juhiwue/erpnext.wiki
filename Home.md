@@ -29,4 +29,59 @@ mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'192.168.%.%
 mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'127.%.%.%' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
 mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
 
+apt install nginx -y
+curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
+apt install yarn -y
+apt install nodejs -y
+# Test nodejs and npm
+node -v && npm -v
+
+apt install redis-server -y
+# Test redis
+redis-server -v
+
+# wkhtmltox
+apt-get install xvfb fontconfig libxrender1 xfonts-75dpi
+wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.stretch_amd64.deb
+dpkg --install wkhtmltox_0.12.5-1.stretch_amd64.deb
+
+# Python und git
+apt install git-core -y
+apt install python-pip -y
+apt install python3-pip -y
+
+apt install libssl-dev -y
+pip install mysqlclient
+apt install supervisor -y
+
+cat <<EOF > /etc/mysql/mariadb.conf.d/60-frappe.cnf
+[mysqld]
+innodb-file-format=barracuda
+innodb-file-per-table=1
+innodb-large-prefix=1
+character-set-client-handshake = FALSE
+character-set-server = utf8mb4
+collation-server = utf8mb4_unicode_ci
+# Set buffer pool size to 50-80% of your computer's memory
+innodb_buffer_pool_size=512M
+# Set the log file size to about 25% of the buffer pool size
+innodb_log_file_size=128M
+innodb_log_buffer_size=64M
+# the default here is 4MB, or maybe (16MB?? in more recent versions)
+#  which sometimes allows for disconnects in the middle of transactions
+max_allowed_packet=64M
+#
+[mysql]
+default-character-set = utf8mb4
+# You can improve performance by indexing. 
+# Also check innodb_buffer_pool_size, should be 50-60% of your memory
+#   https://discuss.erpnext.com/t/erpnext-running-slow/14302/5
+#   https://discuss.erpnext.com/t/very-slow-and-very-bad-performance-v7/30040
+#
+EOF
+
+#REBOOT server
+reboot
+
+
 ```
