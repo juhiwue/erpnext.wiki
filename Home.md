@@ -1,8 +1,9 @@
 
-# Debian 10 Vorbereiten
+# Debian 10 vorbereiten
 
 Install debian 10, 64bit, Netinstall, nur ssh-server als Task ausgewählt
 
+# Pakete installieren 
 apt update
 apt upgrade
 apt install sudo
@@ -21,8 +22,9 @@ apt install emacs-nox mc
 mysql -u root
    exit
 
-  mysql_secure_installation
-  mysqladmin -uroot password 'rasputin'
-  mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'192.168.%.%' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
-  mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'127.%.%.%' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
-  mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
+mysql_secure_installation
+mysqladmin -uroot password 'rasputin'
+mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'192.168.%.%' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
+mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'127.%.%.%' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
+mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
+
