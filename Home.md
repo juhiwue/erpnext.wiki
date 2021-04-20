@@ -3,6 +3,7 @@
 
 Install debian 10, 64bit, Netinstall, nur ssh-server als Task ausgewählt
 
+```bash
 # Pakete installieren
 apt update
 apt upgrade
@@ -28,3 +29,4 @@ mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'192.168.%.%
 mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'127.%.%.%' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
 mysql -uroot -prasputin -Bse "GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost' IDENTIFIED BY 'rasputin' WITH GRANT OPTION;"
 
+```
