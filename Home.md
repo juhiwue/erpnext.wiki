@@ -8,10 +8,6 @@ Install debian 10, 64bit, Netinstall, nur ssh-server als Task ausgewählt
 apt update
 apt upgrade
 apt install sudo
-
-adduser jim
-usermod -aG sudo jim
-
 apt install build-essential -y
 apt install software-properties-common -y
 apt install dirmngr -y
@@ -80,8 +76,28 @@ default-character-set = utf8mb4
 #
 EOF
 
-#REBOOT server
+adduser jim
+usermod -aG sudo jim
+
 reboot
+
+login as jim oder su jim
+cd ~
+
+git clone https://github.com/frappe/bench bench-repo
+sudo pip3 install -e bench-repo
+
+# pip oder pip3???
+#pip3 install -U frappe-bench
+#export PATH=/home/frappe/.local/bin:$PATH
+#echo "export PATH=/home/frappe/.local/bin:$PATH" >> ~/.bashrc
+
+
+bench init frappe-bench --frappe-branch version-13
+cd frappe-bench
+bench new-site site1.local
+bench start
+
 
 
 ```
