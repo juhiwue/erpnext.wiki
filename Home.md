@@ -1,4 +1,21 @@
+# Easy Script
 
+Plain Vanilla
+Ubuntu Server 20.4
+Python 3.8.5 (default, Jan 27 2021, 15:41:15) 
+>= 30GB HD
+> 2 GB RAM
+> 2 Core
+
+wget https://raw.githubusercontent.com/frappe/bench/develop/install.py
+
+sudo python3 install.py --production --version 13 --python 3.8 --user jim
+
+cd frappe-bench
+bench start
+
+
+# Manueller Install
 # Debian 10 vorbereiten
 
 Install debian 10, 64bit, Netinstall, nur ssh-server als Task ausgewählt
