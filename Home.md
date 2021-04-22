@@ -1,8 +1,7 @@
 # Easy Script
 
-Plain Vanilla
-Ubuntu Server 20.4
-Python 3.8.5 (default, Jan 27 2021, 15:41:15) 
+* Plain Vanilla Ubuntu Server 20.4
+* Python 3.8.5 (default, Jan 27 2021, 15:41:15) 
 *  \>= 30GB HD
 *  \> 2 GB RAM
 *  \> 2 Core
