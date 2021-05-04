@@ -8,9 +8,13 @@
 
 ## Produktion
 
-`apt install python3-minimal build-essential python3-setuptools`
-`wget https://raw.githubusercontent.com/frappe/bench/develop/install.py`
-`sudo python3 install.py --production --version 13 --python 3.8 --user jim`
+User Jim ist der erste User; als user Jim dann folgende Befehle ausführen:
+
+sudo apt install python3-minimal build-essential python3-setuptools
+
+wget https://raw.githubusercontent.com/frappe/bench/develop/install.py
+
+sudo python3 install.py --production --version 13 --python 3.8 --user jim
 
 frappe Produktion müsste bereits auf Port 80 laufen
 
