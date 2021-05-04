@@ -6,14 +6,24 @@
 *  \> 2 GB RAM
 *  \> 2 Core
 
+## Produktion
+
+apt install python3-minimal build-essential python3-setuptools
 wget https://raw.githubusercontent.com/frappe/bench/develop/install.py
 
 sudo python3 install.py --production --version 13 --python 3.8 --user jim
 
-ps ax
-ip addr
-
 frappe Produktion müsste bereits auf Port 80 laufen
+
+## Developement
+
+apt install python3-minimal build-essential python3-setuptools
+wget https://raw.githubusercontent.com/frappe/bench/develop/install.py
+
+sudo python3 install.py --develop --version 13 --python 3.8 --user jim
+
+cd frappe-bench
+bench start
 
 
 # Manueller Install
