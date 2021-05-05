@@ -10,7 +10,7 @@
 
 User Jim ist der erste User; als user Jim dann folgende Befehle ausführen:
 
-sudo apt install python3-minimal build-essential python3-setuptools
+sudo apt install python3-minimal build-essential python3-setuptools mc emacs-nox
 
 wget https://raw.githubusercontent.com/frappe/bench/develop/install.py
 
