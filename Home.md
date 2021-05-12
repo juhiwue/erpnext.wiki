@@ -21,9 +21,12 @@ sudo python3 install.py --production --version 13 --python 3.8 --user jim
 frappe Produktion müsste bereits auf Port 80 laufen
 
 ## Developement
-``
-apt install python3-minimal build-essential python3-setuptools
+
+apt install python3-minimal build-essential python3-setuptools  mc emacs-nox
+
 wget https://raw.githubusercontent.com/frappe/bench/develop/install.py
+
+export LC_ALL=C.UTF-8
 
 sudo python3 install.py --develop --version 13 --python 3.8 --user jim
 
